@@ -1,0 +1,6 @@
+{
+  "name": "EduNova — Online Learning Platform",
+  "description": "Master in-demand skills in Web Development, Digital Marketing, AI & Machine Learning, and UI/UX Design with industry mentors and real-world projects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
